@@ -1,0 +1,20 @@
+pipeline {
+    agent any
+    
+    tools{
+        maven "Maven-3.9.4"
+    }
+
+    stages {
+        stage('Clone') {
+            steps {
+                git 'https://github.com/akashezy/maven-web-app2.git'
+            }
+        }
+         stage('Build') {
+            steps {
+                sh 'mvn clean package'
+            }
+        }
+    }
+}
