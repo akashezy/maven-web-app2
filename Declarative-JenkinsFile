@@ -8,11 +8,7 @@ pipeline {
     stages {
         stage('Clone') {
             steps {
-<<<<<<< HEAD
                 git 'https://github.com/akashezy/maven-web-app2.git'
-=======
-                git 'https://github.com/suffixscope/maven-web-app.git'
->>>>>>> f0e9904f87053045ad4c862a8d7a51a12fccc132
             }
         }
          stage('Build') {
