@@ -11,15 +11,9 @@
        src: target
        dest: /home/ansadmin
     - name : Build image
-<<<<<<< HEAD
       command: docker build -t akashezy/mavenwebapp .
     - name : Push Docker Image
       command: docker push akashezy/mavenwebapp
-=======
-      command: docker build -t vinodses/mavenwebapp .
-    - name : Push Docker Image
-      command: docker push vinodses/mavenwebapp
->>>>>>> f0e9904f87053045ad4c862a8d7a51a12fccc132
 - name: Second Play - K8s Deployment
   hosts: eks
   tasks:
