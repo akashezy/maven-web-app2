@@ -25,7 +25,6 @@ All services run on the same EC2 instance. Jenkins uses local addresses to conne
 | Nexus Repository | 3.99.2 Community, port 8081 |
 | Apache Tomcat | Tomcat 9, port 8082 |
 | Docker | Builds and pushes the project image |
-| Kubernetes | Not included in the final pipeline |
 
 ## Setup Steps
 
@@ -92,6 +91,6 @@ The Tool Install stage is displayed by Jenkins for the configured Maven tool. St
 
 ## Scope and Security Notes
 
-The WAR is deployed to standalone Tomcat. The Docker image is built and pushed but is not run by this pipeline. Kubernetes is not included.
+The WAR is deployed to standalone Tomcat. The Docker image is built and pushed but is not run by this pipeline.
 
 Use the EC2 private IP for the SonarQube webhook and the current public IP for browser access. Do not commit credentials, `settings.xml`, private keys, or real EC2 addresses to the repository.
